@@ -1,0 +1,16 @@
+# NEXORA — robots.txt
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /cart
+Disallow: /checkout
+Disallow: /account
+Disallow: /login
+Disallow: /register
+Disallow: /forgot-password
+Disallow: /reset-password
+Disallow: /wishlist
+Disallow: /search
+
+# Sitemap (update host to your production domain):
+Sitemap: https://nexora.eg/sitemap.xml
